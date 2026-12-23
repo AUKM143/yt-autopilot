@@ -1,0 +1,21 @@
+{
+  "channel_name": "AutoFlow AI",
+  "handle": "",
+  "script_style": "tutorial",
+  "niche": "practical AI tools and automation for beginners in India (free tools, step-by-step, no coding background assumed)",
+  "target_audience": "beginners in India looking for free, no-code AI automation workflows",
+  "trending_query_hint": "what beginners in India are asking about and searching for right now in practical AI tools and automation",
+  "script_instructions": "Use concrete, actionable steps with free tools and no coding assumed. Pair well with a companion matte-black Short pointing to this video.",
+  "idea_instructions": "Each topic must promise one concrete, achievable result using free tools, with an angle different from generic listicles.",
+  "long_words": [520, 720],
+  "long_scenes": [9, 13],
+  "long_duration_range": [150, 330],
+  "short_words": [85, 135],
+  "short_scenes": [5, 7],
+  "pad": 0.35,
+  "topics_csv": "topics.csv",
+  "out_dir": "output",
+  "assets_dir": "assets",
+  "music_dir": "assets/music",
+  "footage_dir": "assets/footage"
+}
